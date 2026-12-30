@@ -28,13 +28,26 @@ widescreen, 60 fps, gamepad support and a pixel-art in-game settings menu.
 Nothing in the ROM is modified. Text speed, fades and skip-intro run the game's
 own routines more often or earlier.
 
-## Play (Windows release)
+## Play
 
-1. Run `GunmansProofSNESRecomp.exe`. The launcher finds your ROM automatically if
-   it sits next to the exe and is named `72f6229a-Gunmans_Proof_English_v1.03.sfc`; otherwise click
-   **Browse For ROM** (the ROM is verified by its checksum, so any file name works there).
+**Windows:** run `GunmansProofSNESRecomp.exe`. The launcher finds your ROM
+automatically if it sits next to the exe and is named
+`72f6229a-Gunmans_Proof_English_v1.03.sfc`; otherwise click **Browse For ROM**
+(the ROM is verified by its checksum, so any file name works there).
+
+**Linux (x86-64):** extract `GunmansProof-v<version>-linux-x86_64.tar.gz` and run
+`./GunmansProofSNESRecomp`. It needs glibc 2.39 or newer (Ubuntu 24.04+,
+Fedora 40+, Debian 13+), OpenGL and FreeType; SDL is built in.
 
 Your ROM must match the checked revision (see [ROM identity](#rom-identity)).
+
+## Status
+
+Version 1.0.0 (see `CHANGELOG.md`). Widescreen was also checked in rooms wider
+than 512 px (the sandy lake room scrolls 768 px) at 16:9 and 21:9, walking in
+all four directions, with no stale or wrapped tiles. The Windows build has not
+been verified on real hardware by the author; a save state from just before a
+glitch is the most useful report.
 
 ## Controls
 
