@@ -45,9 +45,8 @@ Your ROM must match the checked revision (see [ROM identity](#rom-identity)).
 
 Version 1.0.0 (see `CHANGELOG.md`). Widescreen was also checked in rooms wider
 than 512 px (the sandy lake room scrolls 768 px) at 16:9 and 21:9, walking in
-all four directions, with no stale or wrapped tiles. The Windows build has not
-been verified on real hardware by the author; a save state from just before a
-glitch is the most useful report.
+all four directions, with no stale or wrapped tiles. A save state from just
+before a glitch is the most useful report.
 
 ## Controls
 
